@@ -32,3 +32,13 @@ Backlog
 To Do
 In Progress
 Done
+
+7. User Stories
+
+As a user, I want to register an account so that I can access the website.
+As a user, I want to log in so that I can access my personal account.
+As a customer, I want to browse products so that I can see available items.
+As a customer, I want to search for products so that I can find items easily.
+As a customer, I want to add products to my shopping cart so that I can purchase them later.
+As a customer, I want to place an order so that I can purchase selected products.
+As a customer, I want to receive order confirmation so that I know my order was successfully placed.

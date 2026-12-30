@@ -35,8 +35,8 @@ Done
 
 7. User Stories
 
-As a user, I want to register an account so that I can access the website.
-As a user, I want to log in so that I can access my personal account.
+As a user, I want to register or login to an account so that I can access the website.
+As a customer, I want to view and update my personal information so that my account details remain accurate.
 As a customer, I want to browse products so that I can see available items.
 As a customer, I want to search for products so that I can find items easily.
 As a customer, I want to add products to my shopping cart so that I can purchase them later.
